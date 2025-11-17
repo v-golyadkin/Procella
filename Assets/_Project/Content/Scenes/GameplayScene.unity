@@ -2152,6 +2152,54 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f0f227ab0ba0706489ebc5dfdaacc6d8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!1 &1298815788
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1298815789}
+  - component: {fileID: 1298815790}
+  m_Layer: 0
+  m_Name: PerkTooltipSystem
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1298815789
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1298815788}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1591579579}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1298815790
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1298815788}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db38c69a50834194abeb3232c397e968, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tooltipPrefab: {fileID: 6472118768833455241, guid: 38db7d2d65389e54ca674c6bd6a5b4bc, type: 3}
+  parentCanvas: {fileID: 1639984089}
+  parentRectTransform: {fileID: 2114232497}
+  offset: {x: 0, y: 0}
 --- !u!1 &1308476719
 GameObject:
   m_ObjectHideFlags: 0
@@ -2242,6 +2290,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   heroData: {fileID: 11400000, guid: c0459097ba633ff489e124473dc6ad6d, type: 2}
   perkData: {fileID: 11400000, guid: ba4fec284f22cd84d80eea656c13a779, type: 2}
+  perkData2: {fileID: 11400000, guid: c28da869c14f5254baa88bac70a612bb, type: 2}
   levelData: {fileID: 11400000, guid: 56807ef895eb4744cbbf83974674cbd2, type: 2}
 --- !u!1 &1414863956
 GameObject:
@@ -2443,13 +2492,11 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 137115461}
-  - {fileID: 366578728}
   - {fileID: 1983585867}
   - {fileID: 1844032262}
   - {fileID: 339852350}
   - {fileID: 959841197}
   - {fileID: 783927245}
-  - {fileID: 458474250}
   - {fileID: 1308476720}
   - {fileID: 204084165}
   - {fileID: 1414863957}
@@ -2458,8 +2505,11 @@ Transform:
   - {fileID: 752337780}
   - {fileID: 1741739129}
   - {fileID: 607301014}
+  - {fileID: 366578728}
+  - {fileID: 458474250}
   - {fileID: 728186529}
   - {fileID: 172484942}
+  - {fileID: 1298815789}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1639984085
