@@ -4,6 +4,8 @@ using UnityEngine;
 public class Perk
 {
     public Sprite Image => _data.Image; 
+    public string Name => _data.Name;
+    public string Description => _data.Description;
 
     private readonly PerkData _data;
     private readonly PerkCondition _condition;
