@@ -12,8 +12,9 @@ GameObject:
   - component: {fileID: 4428839655759798294}
   - component: {fileID: 1328854246400655812}
   - component: {fileID: 878949966556709014}
+  - component: {fileID: 6062820201366095995}
   m_Layer: 5
-  m_Name: PerkUI
+  m_Name: PerkUIPrefab
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -51,6 +52,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   image: {fileID: 878949966556709014}
+  trigger: {fileID: 6062820201366095995}
 --- !u!222 &1328854246400655812
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -89,3 +91,17 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &6062820201366095995
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2192004382572708680}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46b381cf46f8e034cb8a74fbbf9e0139, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  header: 
+  content: 
